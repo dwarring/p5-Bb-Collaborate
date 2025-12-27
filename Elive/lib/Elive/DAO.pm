@@ -14,7 +14,7 @@ use Carp;
 use Try::Tiny;
 use URI;
 
-use Elive::Util qw{1.37};
+use Elive::Util;
 
 __PACKAGE__->mk_classdata('_entities' => {});
 __PACKAGE__->mk_classdata('_aliases');
